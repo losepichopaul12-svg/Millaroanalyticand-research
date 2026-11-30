@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
+import { FiMapPin, FiCheckCircle, FiPieChart } from "react-icons/fi";
 
 function Home() {
   const metrics = [
@@ -82,7 +83,7 @@ function Home() {
           <div className="col-md-4">
             <div className="home-card p-4 h-100 shadow-sm">
               <div className="d-inline-flex align-items-center justify-content-center mb-3 highlight-icon-box">
-                <i className="bi bi-geo-alt fs-5"></i>
+                <FiMapPin />
               </div>
               <h3 className="h5 fw-bold home-heading">Local Field Expertise</h3>
               <p className="home-copy small mb-0">
@@ -94,7 +95,7 @@ function Home() {
           <div className="col-md-4">
             <div className="home-card p-4 h-100 shadow-sm">
               <div className="d-inline-flex align-items-center justify-content-center mb-3 highlight-icon-box">
-                <i className="bi bi-check2-circle fs-5"></i>
+                <FiCheckCircle />
               </div>
               <h3 className="h5 fw-bold home-heading">Accurate Data Collection</h3>
               <p className="home-copy small mb-0">
@@ -106,7 +107,7 @@ function Home() {
           <div className="col-md-4">
             <div className="home-card p-4 h-100 shadow-sm">
               <div className="d-inline-flex align-items-center justify-content-center mb-3 highlight-icon-box">
-                <i className="bi bi-pie-chart fs-5"></i>
+               <FiPieChart />
               </div>
               <h3 className="h5 fw-bold home-heading">Clear Visual Insights</h3>
               <p className="home-copy small mb-0">

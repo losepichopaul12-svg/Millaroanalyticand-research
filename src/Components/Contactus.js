@@ -92,13 +92,13 @@ function Contact() {
               <div className="row g-3 mb-3">
                 <div className="col-md-6">
                   <label className="form-label small fw-semibold heading-dark">
-                    Full Name *
+                    Full Name 
                   </label>
                   <input
                     type="text"
                     required
                     className="form-control"
-                    placeholder="e.g., Sarah Ekai"
+                    placeholder="Sarah Ekai"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                   />
@@ -110,7 +110,7 @@ function Contact() {
                   <input
                     type="text"
                     className="form-control"
-                    placeholder="e.g., Turkana Development Partners"
+                    placeholder=" Turkana Development Partners"
                     value={organization}
                     onChange={(e) => setOrganization(e.target.value)}
                   />
@@ -119,13 +119,13 @@ function Contact() {
 
               <div className="mb-3">
                 <label className="form-label small fw-semibold heading-dark">
-                  Email Address *
+                  Email Address 
                 </label>
                 <input
                   type="email"
                   required
                   className="form-control"
-                  placeholder="name@organization.org"
+                  placeholder="email@organization.org"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                 />

@@ -9,7 +9,7 @@ function Team() {
       bio: "Specializes in statistical modeling and socio-economic surveys across Northern Kenya. Brings 7+ years turning field datasets into policy insights.",
       image:
         "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80",
-      initials: "DE",
+      initials: "D",
     },
     {
       name: "Boaz Ibuya",
@@ -34,6 +34,14 @@ function Team() {
       image:
         "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
       initials: "EK",
+    },
+     {
+      name: "Meya Brian",
+      role: "Technical Lead & Subject Matter Expert",
+      bio: "A versatile specialist providing technical insights and sectoral expertise across agriculture, livelihoods, and community development. Meya supports the translation of research findings into practical strategies and programmatic solutions.",
+      image:
+        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
+      initials: "MB",
     },
   ];
 

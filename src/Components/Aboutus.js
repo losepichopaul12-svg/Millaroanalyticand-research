@@ -1,5 +1,5 @@
 import React from "react";
-import { FiShield, FiMapPin, FiEye } from "react-icons/fi";
+import { FiShield, FiMapPin, FiEye,FiAward, FiCpu, FiUsers } from "react-icons/fi";
 import "./About.css";
 
 function Aboutus() {
@@ -19,6 +19,21 @@ function Aboutus() {
       title: "Clarity",
       desc: "We avoid unnecessary jargon. Our reports and visuals present findings in plain, actionable language.",
     },
+    {
+      icon: <FiAward />,
+      title: "Excellence",
+      desc: "Delivering beyond expectation with rigor and professionalism.",
+    },
+    {
+      icon: <FiCpu />,
+      title: "Innovation",
+      desc: "Applying AI-assisted Analytics,GIS and digital-first methods to generate sharper insight.",
+    },
+    {
+      icon: <FiUsers />,
+      title: "Partnership",
+      desc: "collaborating to c0-create sustainable solutions.",
+    },
   ];
 
   return (
@@ -31,7 +46,7 @@ function Aboutus() {
             Bridging Local Turkana Context with Modern Data Analytics
           </h1>
           <p className="body-copy">
-            Headquartered in Lodwar, Turkana County, Milaro Data Research was founded to solve a critical gap: organizations working in Northern Kenya needed reliable, ground-truthed data gathered by professionals who truly understand the region.
+            Headquartered in Lodwar, Turkana County, Millaro Analytic Research was founded to solve a critical gap: organizations working in Northern Kenya needed reliable, ground-truthed data gathered by professionals who truly understand the region.
           </p>
           <p className="body-copy mb-0">
             Today, we support humanitarian NGOs, county government departments, and private enterprises with end-to-end field surveys, statistical analysis, and clear reporting.
@@ -56,7 +71,7 @@ function Aboutus() {
             <span className="badge vision-badge mb-2">Our Vision</span>
             <h2 className="h4 fw-bold title-dark">Northern Kenya’s Most Trusted Analytics Hub</h2>
             <p className="body-copy mb-0">
-              To be the leading regional center of excellence for empirical field research, local talent development, and evidence-based decision-making.
+              To be East Africa’s most trusted research and analytics partner — equipping governments, NGOs, and private-sector institutions with the evidence, technology, and insight to drive inclusive growth and innovation.
             </p>
           </div>
         </div>

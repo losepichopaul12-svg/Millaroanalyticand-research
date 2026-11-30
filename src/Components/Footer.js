@@ -12,7 +12,7 @@ function Footer() {
           {/* Column 1: Brand & Lodwar Office Info */}
           <div className="col-md-4">
             <div className="fw-bold fs-5 mb-2">
-              MILARO <span style={{ color: "#D97706" }}>DATA RESEARCH</span>
+              MILLARO ANALYTICS <span style={{ color: "#D97706" }}>AND  RESEARCH</span>
             </div>
             <p className="small text-light opacity-75 mb-3">
               Empirical field data collection, statistical analysis, and M&amp;E reporting based in Lodwar, Turkana County, Kenya.
@@ -80,7 +80,7 @@ function Footer() {
               </li>
               <li>
                 <i className="bi bi-telephone me-2"></i>
-                +254 740--757340
+                +254 740-757-340
               </li>
             </ul>
             <div className="d-flex flex-wrap gap-2">
@@ -101,7 +101,7 @@ function Footer() {
                 <i className="bi bi-twitter-x me-1"></i> X
               </a>
               <a
-                href="https://x.com"
+                href="https://www.facebook.com"
                 target="_blank"
                 rel="noreferrer"
                 className="btn btn-sm btn-outline-light rounded-3 px-3"
@@ -109,7 +109,7 @@ function Footer() {
                 <i className="bi bi-twitter-x me-1"></i>facebook
               </a>
               <a
-                href="https://x.com"
+                href="https://www.tiktok.com"
                 target="_blank"
                 rel="noreferrer"
                 className="btn btn-sm btn-outline-light rounded-3 px-3"
@@ -117,7 +117,7 @@ function Footer() {
                 <i className="bi bi-twitter-x me-1"></i>tiktok
               </a>
               <a
-                href="https://x.com"
+                href="https://wa.me/254700000000"
                 target="_blank"
                 rel="noreferrer"
                 className="btn btn-sm btn-outline-light rounded-3 px-3"
