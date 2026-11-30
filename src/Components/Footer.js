@@ -137,6 +137,7 @@ function Footer() {
 
         <div className="pt-3 text-center small text-light opacity-50">
           &copy; {new Date().getFullYear()} Millaro Analytic,Research &Consultancy• Lodwar, Turkana County, Kenya. All rights reserved.
+          <p>Developed and maintained by:<a  href="losepichopaul-portfolio.onrender.com"  target="_blank"><em>Losepicho Paul</em></a></p>
         </div>
       </div>
     </footer>
