@@ -5,32 +5,30 @@ function Team() {
   const members = [
     {
       name: "Dimphine Epetet",
-      role: "Lead Data Analyst",
-      bio: "Specializes in statistical modeling and socio-economic surveys across Northern Kenya. Brings 7+ years turning field datasets into policy insights.",
+      role: "Program and Project Manager ",
+      bio: " A results-driven manager skilled in project coordination, stakeholder engagement, and implementation oversight. Dimphine ensures that all MARC projects are delivered on time, within scope, and aligned with client objectives and quality standards.",
       image:
         "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80",
-      initials: "D",
+      initials: "DE",
     },
     {
       name: "Boaz Ibuya",
-      role: "Field Operations Coordinator",
-      bio: "Manages trained enumerator teams across all 7 Turkana sub-counties. Expert in mobile data collection logistics and community engagement.",
-      image:
-        "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=500&q=80",
+      role: "Field Coordinator & Enumerator Lead ",
+      bio: "An experienced field professional overseeing data collection logistics, quality assurance, and field team supervision. Boaz ensures data integrity through meticulous planning, training, and field management",
+      image: "/Team/boaz.jpeg",
       initials: "BI",
     },
     {
       name: "Loreng Gerald",
-      role: "M&E Specialist",
-      bio: "Designs baseline, midline, and endline evaluation frameworks for humanitarian NGOs, county programs, and livelihood initiatives.",
-      image:
-        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80",
+      role: "Data Scientist & Statistician ",
+      bio: "An accomplished data analyst with strong expertise in statistical modeling, data visualization, and performance measurement systems. Gerald leads MARC’s data analytics portfolio, ensuring that data insights are translated into clear, actionable intelligence for decision-making.",
+      image: "/Team/gerald.jpeg",
       initials: "LG",
     },
     {
       name: "Dr.Eriong`oa Kanyamann,PHD",
-      role: "ICT & Systems Lead",
-      bio: "Builds digital KoboToolbox/ODK questionnaires, automated validation checks, and interactive visual dashboards for partner organizations.",
+      role: "Research & M&E Specialist ",
+      bio: "A seasoned researcher and evaluation expert with extensive experience in designing and managing large-scale studies, program assessments, and data-driven learning initiatives. Dr. Kenyamann leads the development of robust research frameworks and ensures methodological excellence across all MARC projects.",
       image:
         "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
       initials: "EK",
@@ -39,8 +37,7 @@ function Team() {
       name: "Meya Brian",
       role: "Technical Lead & Subject Matter Expert",
       bio: "A versatile specialist providing technical insights and sectoral expertise across agriculture, livelihoods, and community development. Meya supports the translation of research findings into practical strategies and programmatic solutions.",
-      image:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
+      image: "Team/brian.jpeg",
       initials: "MB",
     },
   ];
