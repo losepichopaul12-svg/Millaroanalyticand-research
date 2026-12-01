@@ -5,7 +5,7 @@ import "./Navbar.css";
 function Navbar() {
   return (
     <>
-      <nav className="navbar navbar-expand-lg navbar-light bg-white custom-navbar">
+      <nav className="navbar navbar-expand-lg navbar-light bg-white custom -navbar">
         <div className="container">
           {/* Logo + Brand Name -> Back Home */}
           <Link

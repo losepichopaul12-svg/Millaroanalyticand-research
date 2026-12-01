@@ -1,4 +1,4 @@
-import  { useState } from "react";
+import { useState } from "react";
 import "./Contact.css";
 
 function Contact() {
@@ -6,15 +6,47 @@ function Contact() {
   const [organization, setOrganization] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [formSubmitted, setFormSubmitted] = useState(false);
+  const [status, setStatus] = useState("idle");
+  const [errorMessage, setErrorMessage] = useState("");
 
-  const handleContactSubmit = (e) => {
+  const handleContactSubmit = async (e) => {
     e.preventDefault();
-    setFormSubmitted(true);
-    setName("");
-    setOrganization("");
-    setEmail("");
-    setMessage("");
+    setStatus("sending");
+    setErrorMessage("");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "2bc44245-7d86-4fe3-9965-24389df56e3d",
+          subject: `New Inquiry from ${name} - Milaro Data Research`,
+          name,
+          organization,
+          email,
+          message,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success) {
+        setStatus("success");
+        setName("");
+        setOrganization("");
+        setEmail("");
+        setMessage("");
+      } else {
+        setStatus("error");
+        setErrorMessage(data.message || "Could not send message. Please try again.");
+      }
+    } catch (err) {
+      setStatus("error");
+      setErrorMessage("Network error. Please check your connection and try again.");
+    }
   };
 
   return (
@@ -32,7 +64,6 @@ function Contact() {
       </div>
 
       <div className="row g-4 align-items-stretch">
-        {/* Left Column: Lodwar Office Details */}
         <div className="col-lg-5">
           <div className="side-panel p-4 p-lg-5 h-100 shadow-sm">
             <h2 className="h4 fw-bold mb-3 text-white">Lodwar Head Office</h2>
@@ -54,8 +85,7 @@ function Contact() {
 
               <div>
                 <div className="side-label">Email</div>
-                <div>millaro.arc@gmail.com 
-</div>
+                <div>millaro.arc@gmail.com</div>
               </div>
 
               <div>
@@ -67,24 +97,38 @@ function Contact() {
           </div>
         </div>
 
-        {/* Right Column: Interactive React Contact Form */}
         <div className="col-lg-7">
           <div className="main-card p-4 p-lg-5 h-100 shadow-sm">
             <h2 className="h4 fw-bold mb-3 heading-dark">Send Us a Message</h2>
 
-            {formSubmitted && (
+            {status === "success" && (
               <div
                 className="alert alert-success d-flex align-items-center justify-content-between"
                 role="alert"
               >
                 <div>
-                  <strong>Thank you!</strong> Your inquiry has been received by our Lodwar team. We will respond within 1 business day.
+                  <strong>Thank you!</strong> Your inquiry has been sent to our Lodwar team. We will respond within 1 business day.
                 </div>
                 <button
                   type="button"
                   className="btn-close ms-3"
                   aria-label="Close"
-                  onClick={() => setFormSubmitted(false)}
+                  onClick={() => setStatus("idle")}
+                />
+              </div>
+            )}
+
+            {status === "error" && (
+              <div
+                className="alert alert-danger d-flex align-items-center justify-content-between"
+                role="alert"
+              >
+                <div>{errorMessage}</div>
+                <button
+                  type="button"
+                  className="btn-close ms-3"
+                  aria-label="Close"
+                  onClick={() => setStatus("idle")}
                 />
               </div>
             )}
@@ -93,7 +137,7 @@ function Contact() {
               <div className="row g-3 mb-3">
                 <div className="col-md-6">
                   <label className="form-label small fw-semibold heading-dark">
-                    Full Name 
+                    Full Name *
                   </label>
                   <input
                     type="text"
@@ -111,7 +155,7 @@ function Contact() {
                   <input
                     type="text"
                     className="form-control"
-                    placeholder=" Turkana Development Partners"
+                    placeholder="Turkana Development Partners"
                     value={organization}
                     onChange={(e) => setOrganization(e.target.value)}
                   />
@@ -120,7 +164,7 @@ function Contact() {
 
               <div className="mb-3">
                 <label className="form-label small fw-semibold heading-dark">
-                  Email Address 
+                  Email Address *
                 </label>
                 <input
                   type="email"
@@ -146,8 +190,12 @@ function Contact() {
                 />
               </div>
 
-              <button type="submit" className="btn action-btn px-4 py-2 rounded-3">
-                Send Message
+              <button
+                type="submit"
+                disabled={status === "sending"}
+                className="btn action-btn px-4 py-2 rounded-3"
+              >
+                {status === "sending" ? "Sending..." : "Send Message"}
               </button>
             </form>
           </div>
