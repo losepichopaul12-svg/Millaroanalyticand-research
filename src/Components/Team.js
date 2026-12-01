@@ -29,8 +29,7 @@ function Team() {
       name: "Dr.Eriong`oa Kanyamann,PHD",
       role: "Research & M&E Specialist ",
       bio: "A seasoned researcher and evaluation expert with extensive experience in designing and managing large-scale studies, program assessments, and data-driven learning initiatives. Dr. Kenyamann leads the development of robust research frameworks and ensures methodological excellence across all MARC projects.",
-      image:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
+      image:"/Team/kanyaman.jpeg",
       initials: "EK",
     },
      {
