@@ -54,7 +54,8 @@ function Contact() {
 
               <div>
                 <div className="side-label">Email</div>
-                <div>info@milaroresearch.co.ke</div>
+                <div>millaro.arc@gmail.com 
+</div>
               </div>
 
               <div>
