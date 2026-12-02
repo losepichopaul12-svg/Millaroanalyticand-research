@@ -22,8 +22,8 @@ function Contact() {
           Accept: "application/json",
         },
         body: JSON.stringify({
-          access_key: "2bc44245-7d86-4fe3-9965-24389df56e3d",
-          subject: `New Inquiry from ${name} - Milaro Data Research`,
+          access_key: "c8e4fa8a-b4c5-4024-b925-0767fcbc4050",
+          subject: `New Inquiry from ${name} - Millaro Analytics and consultancy Research`,
           name,
           organization,
           email,
